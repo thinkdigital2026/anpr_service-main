@@ -1,0 +1,5 @@
+functions-framework==3.*
+Pillow
+google-cloud-aiplatform
+vertexai
+python-magic
